@@ -18,3 +18,4 @@ export class ElectricityController {
     return this.electricityService.calculate(parsedUnits, type);
   }
 }
+// รับ units และ type    ตรวจว่าหน่วยไฟเป็นจำนวนเต็มตั้งแต่ 0 ขึ้นไป แล้วส่งให้ ElectricityService คำนวณค่าไฟ  

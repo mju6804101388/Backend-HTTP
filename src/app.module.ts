@@ -23,3 +23,5 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
   providers: [AppService],
 })
 export class AppModule {}
+//Module ใช้จัดกลุ่ม Controller กับ Service ที่เกี่ยวข้องกันไว้ด้วยกัน  
+//AppModule เป็นโมดูลหลัก  ทำหน้าที่นำโมดูลย่อยทั้งสามเข้าใน imports  พื่อให้ NestJS โหลด Controller และเปิดใช้งาน route

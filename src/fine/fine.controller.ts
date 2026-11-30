@@ -18,3 +18,4 @@ export class FineController {
     return this.fineService.calculate(parsedDays, type);
   }
 }
+// รับ days และ type  ตรวจว่าวันเป็นจำนวนเต็มตั้งแต่ 0 ขึ้นไป แล้วส่งให้ FineService คำนวณค่าปรับ  

@@ -36,3 +36,4 @@ export class ShippingController {
     );
   }
 }
+// รับ weight และ zone จาก URL ตรวจสอบข้อมูล แล้วส่งให้ ShippingService คำนวณ
